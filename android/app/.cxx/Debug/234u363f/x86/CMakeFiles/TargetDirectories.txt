@@ -1,0 +1,2 @@
+/Users/seven/FlutterApps/sisters_trucking/android/app/.cxx/Debug/234u363f/x86/CMakeFiles/edit_cache.dir
+/Users/seven/FlutterApps/sisters_trucking/android/app/.cxx/Debug/234u363f/x86/CMakeFiles/rebuild_cache.dir
