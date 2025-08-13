@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1058819937934",
+    "project_id": "sisterstrucking-54022",
+    "storage_bucket": "sisterstrucking-54022.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1058819937934:android:772a0dba136fbe7bb65bdf",
+        "android_client_info": {
+          "package_name": "com.example.sisters_trucking"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAni_R91o7RnNuCTjrnk5qzEIyaAv98bx4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
